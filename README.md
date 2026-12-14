@@ -310,13 +310,13 @@ This is a consolidated history based on the firmware's supplied development chan
 
 | Name | Profile | Contribution |
 |---|---|---|
-| K Koti Venkateswar Reddy | [GitHub](https://github.com/KotiVR) | Project development |
-| K Jaswanth | [LinkedIn](https://www.linkedin.com/in/jaswanthkotha-kotha-75ba06389/) | Project contribution |
-| K V P Yaswanth Reddy | [LinkedIn](https://www.linkedin.com/in/kvp-yaswanth-reddy-7a121538a/) | Project contribution |
+| K Koti Venkateswar Reddy | [GitHub](https://github.com/KotiVR) | Project Lead, Firmware Developer & Hardware Testing |
+| K Jaswanth | [LinkedIn](https://www.linkedin.com/in/jaswanthkotha-kotha-75ba06389/) | Hardware & Circuit Integration |
+| K V P Yaswanth Reddy | [LinkedIn](https://www.linkedin.com/in/kvp-yaswanth-reddy-7a121538a/) | Hardware Integration & System Integration |
 
 ## Project Support
 
-Thanks to the other team members who invested their time and supported the project during its development.
+Thanks to the other team members **T Sai Ram, Lakki Reddy Mahesh, P Lokesh** who invested their time and supported the project during its development.
 
 ## Contact
 
