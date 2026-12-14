@@ -308,9 +308,11 @@ This is a consolidated history based on the firmware's supplied development chan
 
 ## Contributors
 
-- **K Koti Venkateswar Reddy** — [GitHub](https://github.com/KotiVR)
-- **K Jaswanth** — [LinkedIn](https://www.linkedin.com/in/jaswanthkotha-kotha-75ba06389/)
-- **K V P Yaswanth Reddy** — [LinkedIn](https://www.linkedin.com/in/kvp-yaswanth-reddy-7a121538a/)
+| Name | Profile | Contribution |
+|---|---|---|
+| K Koti Venkateswar Reddy | [GitHub](https://github.com/KotiVR) | Project development |
+| K Jaswanth | [LinkedIn](https://www.linkedin.com/in/jaswanthkotha-kotha-75ba06389/) | Project contribution |
+| K V P Yaswanth Reddy | [LinkedIn](https://www.linkedin.com/in/kvp-yaswanth-reddy-7a121538a/) | Project contribution |
 
 ## Project Support
 
